@@ -42,7 +42,6 @@
 | `unisoc-unlock-main/` | Инструмент `unisoc-unlock` для разблокировки загрузчика Unisoc |
 | `Drivers/`, `usb_driver/`, `zadig-2.9.exe` | Драйверы Spreadtrum (`sprdvcom.inf`), Google USB Driver и Zadig (`WinUSB`) |
 | `Tool/WriteFW/` | Официальный прошивальщик `UpgradeDownload.exe` (в `UpgradeDownload.ini` включены `CanEdit = 1` и `CanSelect = 1`) |
-| `PMT4327_3G_RU.20190919.1.0.06_to_PMT4327_3G_RU.20191112.1.0.09.zip` | Официальное OTA-обновление с сайта Prestigio |
 
 > **Примечание для GitHub:** файлы размером более 100 МБ (`Prestigio-Grace-PMT4327.zip`, `*.pac`, `dump_vendor.img`, `patched_vendor.img`) исключены из Git через `.gitignore`, но сохранены локально в рабочей папке.
 
