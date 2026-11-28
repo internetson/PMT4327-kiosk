@@ -45,7 +45,7 @@
 | `Drivers/`, `usb_driver/`, `zadig-2.9.exe` | Драйверы Spreadtrum (`sprdvcom.inf`), Google USB Driver и Zadig (`WinUSB`) |
 | `Tool/WriteFW/` | Официальный прошивальщик `UpgradeDownload.exe` (в `UpgradeDownload.ini` включены `CanEdit = 1` и `CanSelect = 1`) |
 
-> **Примечание для GitHub:** файлы размером более 100 МБ (`Prestigio-Grace-PMT4327.zip`, `*.pac`, `dump_vendor.img`, `patched_vendor.img`) исключены из Git через `.gitignore`, но сохранены локально в рабочей папке.
+> **Примечание для GitHub:** файлы размером более 100 МБ (`Prestigio-Grace-PMT4327.zip`, `*.pac`, `dump_vendor.img`, `patched_vendor.img`) исключены из Git через `.gitignore`. Оригинальная заводская прошивка **`Prestigio-Grace-PMT4327.zip`** находится в разделе **Releases** этого проекта на GitHub.
 
 ---
 
