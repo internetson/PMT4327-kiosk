@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+Tool/WriteFW/ImageFiles/*
+!Tool/WriteFW/ImageFiles/.gitkeep
+
+# Файлы >100 МБ (превышают лимит GitHub, хранятся локально)
+*.pac
+Prestigio-Grace-PMT4327.zip
+dump_vendor.img
+patched_vendor.img
